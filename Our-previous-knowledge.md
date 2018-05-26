@@ -1,6 +1,6 @@
 # Hey there!
 
-Before we can dive into our workshop__, I would like to ask you for 3 things: _answers_, _creativity_, and _preparation_.
+Before we can dive into our workshop, I would like to ask you for 3 things: _answers_, _creativity_, and _preparation_.
 
 For the _preparation_:
 - Please install Python from here...
